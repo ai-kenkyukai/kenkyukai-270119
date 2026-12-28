@@ -7,6 +7,13 @@
 
 ---
 
+## 1/19の例会（ローカルLLM初回・2月につなげる回）
+
+- 1/19開催案内：https://ai-kenkyukai-202609.ryui2.chatgpt.site/2027-01-19/
+- 資料：https://local-llm-guide.ryui2.chatgpt.site/?utm_source=chatgpt.com
+
+---
+
 ## 当日の流れ
 
 | 時間の目安 | パート | 内容 |
